@@ -1,0 +1,48 @@
+/* Rick Morgan Media - Color Theme */
+
+body {
+	background-color: #121212; /* Almost black background */
+	color: #FFFFFF;			   /* White text */
+	font-family: Arial, Helvetica, sans-serif; /* Clean Font */
+}
+
+header {
+	text-align: center;
+	padding: 15px;
+}
+
+header img {
+	max-width: 100%; /* Ensures mainbanner.png fits the screen */
+	height: auto;
+}
+
+nav {
+		text-align: center;
+		padding: 15px;
+		border-top: 2px solid #808080; /*Gray border */
+		border-bottom: 2px solid #808080; /* Gray border */
+}
+
+nav a {
+		color: #FFFFFF;
+		text-decoration: none;
+		font-weight: bold;
+		padding: 0 15px;
+}
+
+nav a:hover {
+		color: #CCCCCC; /* Subtle gray hover effect */
+}
+
+main {
+		padding: 20px;
+		max-width: 900px;
+		margin: auto;
+}
+
+footer {
+		text-align: center;
+		font-size: 0.9em;
+		padding: 30px;
+		border-top: 1px solid #444444; /* Darker gray footer border */
+}
